@@ -6,9 +6,12 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          I am Aman Kushwah, a 4th-year B.Tech student in Computer Science
+          (AIML and IoT) at GLA University. I am passionate about AI,
+          machine learning, software development, and web development, with strong
+          foundations in Python, Java, and real-world automation. I enjoy
+          building practical systems that combine intelligent models, scalable
+          APIs, and clean user experiences.
         </p>
       </div>
     </div>

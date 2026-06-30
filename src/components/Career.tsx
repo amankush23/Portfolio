@@ -15,43 +15,43 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>B.Tech in Computer Science (AIML and IoT)</h4>
+                <h5>GLA University, Mathura (Uttar Pradesh), India</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>Jun 2027 (Expected)</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Current CPI: 8.54/10. Focused on AI, ML, Software Development, and core Computer
+              Science subjects including DSA, Operating Systems, DBMS, and
+              Computer Networks.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Higher Secondary, Science (PCM)</h4>
+                <h5>M.A.B. Inter College, Agra, Uttar Pradesh</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>May 2023</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Completed higher secondary education with 84.8%, strengthening
+              analytical and mathematical foundation for engineering studies.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Machine Learning Certification - JOVAC Program</h4>
+                <h5>GLA University in collaboration with Coding Blocks</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>Certified</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Completed training on foundational and advanced ML algorithms
+              with hands-on projects in regression, classification, clustering,
+              and NLP, including model building, preprocessing, evaluation, and
+              deployment practices. 
             </p>
           </div>
         </div>
